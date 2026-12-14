@@ -1,0 +1,7 @@
+exclude_patterns:
+- '**/.*'
+- '**/.cocoindex_code'
+include_patterns:
+- '**/*.json'
+- '**/*.md'
+- '**/*.mjs'

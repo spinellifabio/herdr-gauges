@@ -1,0 +1,14 @@
+{
+  "compact": true,
+  "staleMinutes": 60,
+  "timeoutSeconds": 30,
+  "always": ["cpu", "ram"],
+  "thresholds": {
+    "cpu": [75, 90],
+    "ram": [80, 90],
+    "disk": [80, 90],
+    "gpu": [75, 90],
+    "week": [50, 90],
+    "session": [80, 100]
+  }
+}

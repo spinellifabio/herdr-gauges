@@ -1,0 +1,18 @@
+# CocoIndex Code (ccc)
+/.cocoindex_code/*
+!/.cocoindex_code/settings.yml
+
+# Dependencies, logs, local env
+node_modules/
+*.log
+.env
+.env.*
+
+# OS, editor and download junk
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.crdownload
+*.stackdump
